@@ -1,0 +1,11 @@
+# Packages for the VeriStamp demo (Python 3.10 or newer; 3.11 or 3.12 is the safest).
+# M1's code imports pandas, scikit-learn and tqdm, so they are needed even though the demo does not train anything.
+torch
+torchvision
+gradio
+pillow
+numpy
+transformers
+pandas
+scikit-learn
+tqdm
